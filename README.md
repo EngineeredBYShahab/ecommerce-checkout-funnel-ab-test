@@ -35,13 +35,13 @@ I managed this analysis using a standard task board in Jira (`CFA-1` through `CF
 
 ```text
 ecommerce-checkout-funnel-ab-test/
-├── agile_docs/                  # Screenshots of Jira board and Confluence pages
-├── dashboard/                   # Power BI (.pbix) file and dashboard screenshot
+├── agile_docs/                  
+├── dashboard/                   
 ├── data/
-│   └── raw/                     # 50,000-row event dataset (checkout_ab_events.csv)
-├── notebooks/                   # Jupyter Notebook with Python statistical tests
-├── sql/                         # MySQL queries for funnel and drop-off analysis         
-└── README.md                    # Project overview and results
+│   └── raw/                     
+├── notebooks/                   
+├── sql/                                
+└── README.md                    
 ```
 
 ---
